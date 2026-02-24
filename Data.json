@@ -1,0 +1,90 @@
+{
+  "society": {
+    "name": "LUANAR Computing Society",
+    "abbreviation": "LCS",
+    "motto": "Where Computing Meets Sustainable Agriculture",
+    "foundingMembers": 13,
+    "contact": {
+      "phone": "0995 437 176 / 0887 942 211",
+      "email": "lcomputingsociety@gmail.com"
+    }
+  },
+  "focusAreas": [
+    {
+      "id": 1,
+      "icon": "",
+      "title": "Software Development",
+      "description": "Master modern web, mobile, and cloud technologies. Build production-ready applications using frameworks like React, Node.js, Flutter, and more."
+    },
+    {
+      "id": 2,
+      "icon": "",
+      "title": "Data Science & AI",
+      "description": "Harness the power of machine learning, analytics, and predictive modeling to solve agricultural challenges and optimize farming processes."
+    },
+    {
+      "id": 3,
+      "icon": "",
+      "title": "Agricultural Technology",
+      "description": "Develop automation systems and precision farming solutions that transform traditional agriculture into smart farming."
+    },
+    {
+      "id": 4,
+      "icon": "",
+      "title": "Open Source Collaboration",
+      "description": "Contribute to global projects, collaborate on team initiatives, conduct code reviews, and master version control systems."
+    },
+    {
+      "id": 5,
+      "icon": "",
+      "title": "Innovation Workshops",
+      "description": "Participate in hands-on learning sessions, expert-led seminars, and intensive skill-building programs covering cutting-edge technologies."
+    },
+    {
+      "id": 6,
+      "icon": "",
+      "title": "Career Development",
+      "description": "Build your professional network, compete in hackathons and coding challenges, and accelerate your path to a successful tech career."
+    }
+  ],
+  "eligibilityCriteria": [
+    {
+      "id": 1,
+      "icon": "",
+      "text": "Must be a registered LUANAR student (Year 1, 2, or 3)"
+    },
+    {
+      "id": 2,
+      "icon": "",
+      "text": "Cannot hold executive positions in other clubs or societies"
+    },
+    {
+      "id": 3,
+      "icon": "",
+      "text": "Must demonstrate genuine interest in coding and technology"
+    },
+    {
+      "id": 4,
+      "icon": "",
+      "text": "Prior tech projects or experience is a strong advantage"
+    }
+  ],
+  "codeExamples": {
+    "hero": "class AgriTech:\n    def __init__(self):\n        self.innovation = True\n        self.impact = 'Global'\n    \n    def transform_agriculture(self):\n        while self.innovation:\n            yield 'sustainable_future'\n\n# LUANAR Computing Society\nlcs = AgriTech()\nfuture = lcs.transform_agriculture()",
+    "about": "# LUANAR Computing Society\nimport innovation\nfrom agriculture import sustainable_future\n\nclass Society:\n    def __init__(self):\n        self.members = []\n        self.mission = 'AgriTech Revolution'\n    \n    def build_future(self):\n        for student in self.members:\n            student.learn()\n            student.create()\n            student.impact()\n\nlcs = Society()\nlcs.build_future()"
+  },
+  "stats": [
+    {
+      "label": "Founding Members",
+      "value": "13"
+    },
+    {
+      "label": "Focus Areas",
+      "value": "6"
+    },
+    {
+      "label": "Opportunities",
+      "value": "∞"
+    }
+  ]
+}

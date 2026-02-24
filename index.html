@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LUANAR Computing Society - Where Computing Meets Sustainable Agriculture. Join 13 founding members in building the future of AgriTech.">
+    <meta name="keywords" content="LUANAR, Computing Society, AgriTech, Programming, Data Science, Agriculture Technology">
+    <title>LUANAR Computing Society | LCS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Robot Background Layer -->
+    <div id="robot-layer"></div>
+
+    <!-- Animated Code Background -->
+    <div id="code-background"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-brackets">&lt;/&gt;</span>
+                <span class="logo-text">LUANAR CS</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#focus">Focus Areas</a></li>
+                <li><a href="#eligibility">Eligibility</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>Seeking 13 Founding Members</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line" data-text="LUANAR">LUANAR</span>
+                <span class="title-line" data-text="COMPUTING">COMPUTING</span>
+                <span class="title-line highlight" data-text="SOCIETY">SOCIETY</span>
+            </h1>
+            <p class="hero-subtitle">Where Computing Meets Sustainable Agriculture</p>
+            <p class="hero-subtitle-2">Calling students from BUNDA, NRC and CITY CAMPUS</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-label">Founding Members</div>
+                    <div class="stat-value">13</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Focus Areas</div>
+                    <div class="stat-value">6</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label">Opportunities</div>
+                    <div class="stat-value">∞</div>
+                </div>
+            </div>
+            <a href="#contact" class="cta-button">
+                <span>Join the Society</span>
+            </a>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-code">
+                <pre><code id="heroCode"></code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Mission</span>
+                <h2 class="section-title">Building Tomorrow's AgriTech Leaders</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>LUANAR Computing Society is a multidisciplinary community promoting computing, software development, data science, and digital innovation for agriculture and natural resources.</p>
+                    <p>We're creating a hub where technology meets agriculture, empowering students to build solutions that transform farming, enhance sustainability, and drive the future of food security.</p>
+                    <p>We will actively collaborate with computing societies from UNIMA, MUBAS, MUST, and MZUNI to foster a unified tech ecosystem across Malawi.</p>
+                    <div class="about-features">
+                        <div class="feature-badge">
+                            <span>Innovation First</span>
+                        </div>
+                        <div class="feature-badge">
+                            <span>Global Impact</span>
+                        </div>
+                        <div class="feature-badge">
+                            <span>Collaborative Learning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">society.py</div>
+                        </div>
+                        <div class="window-content">
+                            <pre><code id="aboutCode"></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus Areas Section -->
+    <section id="focus" class="focus">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What We Do</span>
+                <h2 class="section-title">Our Focus Areas</h2>
+            </div>
+            <div class="focus-grid" id="focusGrid"></div>
+        </div>
+    </section>
+
+    <!-- Eligibility Section -->
+    <section id="eligibility" class="eligibility">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Join Us</span>
+                <h2 class="section-title">Eligibility Criteria</h2>
+            </div>
+            <div class="eligibility-banner">
+                <h3>Seeking 13 Founding Members</h3>
+                <p>Be part of the founding team that shapes LUANAR's tech future</p>
+            </div>
+            <div class="criteria-grid" id="criteriaGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Ready to Code the Future?</h2>
+                    <p>Join the LUANAR Computing Society and be part of something extraordinary.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-text">
+                                <div class="contact-label">for more details Call or WhatsApp</div>
+                                <div class="contact-value">0995 437 176 </div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-text">
+                                <div class="contact-label">Email Address</div>
+                                <a href="mailto:lcomputingsociety@gmail.com" class="contact-value email-link">lcomputingsociety@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div id="applicationStatus" style="text-align: center; padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary-cyan);">Application Status</h3>
+                        <p style="font-size: 1.2rem; line-height: 1.6;">Applications open on 28 February at 06:00 AM (CAT) and close on 2 March at 18:00.</p>
+                        <div id="countdown" class="countdown">
+                            <div class="time-block"><span id="days">00</span><span class="label">Days</span></div>
+                            <div class="time-block"><span id="hours">00</span><span class="label">Hours</span></div>
+                            <div class="time-block"><span id="minutes">00</span><span class="label">Minutes</span></div>
+                            <div class="time-block"><span id="seconds">00</span><span class="label">Seconds</span></div>
+                        </div>
+                    </div>
+                    <form id="contactForm" style="display: none;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required autocomplete="email" inputmode="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="year">Year of Study</label>
+                            <select id="year" name="year" required>
+                                <option value="">Select Year</option>
+                                <option value="1">Year 1</option>
+                                <option value="2">Year 2</option>
+                                <option value="3">Year 3</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="programme">Programme of Study</label>
+                            <input type="text" id="programme" name="programme" required autocomplete="off">
+                        </div>
+                        <div class="form-group">
+                            <label for="projectImages">Completed Projects Images</label>
+                            <input type="file" id="projectImages" name="projectImages" multiple accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Why do you want to join(150 words)?</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span>Submit Application</span>
+                        </button>
+                    </form>
+
+                    <!-- Question Box -->
+                    <div class="question-box" style="margin-top: 2rem; border-top: 1px solid var(--glass-border); padding-top: 2rem;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 1rem; color: var(--primary-cyan);">Have a quick question?</h3>
+                        <div class="form-group">
+                            <textarea id="quickQuestion" rows="2" placeholder="Type your question here..." style="margin-bottom: 1rem;"></textarea>
+                            <button id="askWhatsappBtn" class="submit-button" style="background: linear-gradient(135deg, #25D366, #128C7E);">Ask on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-brackets">&lt;/&gt;</span>
+                        <span class="logo-text">LUANAR CS</span>
+                    </div>
+                    <p>Building the Future of Agriculture Through Technology</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#focus">Focus Areas</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li>0995 437 176</li>
+                        <li>lcomputingsociety@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUANAR Computing Society. All rights reserved.</p>
+                <p>Open to All Students • All Disciplines • All Experience Levels</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
